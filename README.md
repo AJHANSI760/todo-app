@@ -17,7 +17,7 @@ Open index.html in a browser.
 
 ##CODE
 
-1 . index.html 
+## 1 . index.html 
 
 <!DOCTYPE html>
 <html>
@@ -37,7 +37,7 @@ Open index.html in a browser.
 </body>
 </html>
 
-2. style.css
+## 2. style.css
 
 body {
     font-family: Arial;
@@ -74,7 +74,7 @@ li {
     justify-content: space-between;
 }
 
-3.script.js
+## 3.script.js
 
 function addTask() {
     let input = document.getElementById("taskInput");
