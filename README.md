@@ -1,2 +1,2 @@
 # todo-app
-A simple and efficient To-Do List web application built using HTML, CSS, and JavaScript to manage daily tasks with a clean and user-friendly interface.
+This To-Do List application is a beginner-friendly web project designed to help users organize and manage their daily tasks. It allows users to add and delete tasks dynamically using JavaScript, demonstrating core frontend development concepts such as event handling.
