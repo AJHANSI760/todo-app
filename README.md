@@ -13,7 +13,7 @@ A simple To-Do List application built using HTML, CSS, and JavaScript.
 - JavaScript
 - 
 ## How to Run
-Open index.html in a browser.
+Open index.html in a browser
 
 ##CODE
 
